@@ -22,9 +22,17 @@ Keep the full 15-mers for NetMHCIIpan predictions and structural modeling. Compa
 - `HLA-DRB3*01:01`, `HLA-DRB3*02:02`
 - `HLA-DRB4*01:01`, `HLA-DRB5*01:01`
 
-### Structural analysis (steps 08–09 in the companion workflow)
+## 08–09 · Structural analysis
 
-For AlphaFold 3 and HADDOCK procedures, see [steps 08 and 09](https://github.com/kluong4/Ewing_Sarcoma_nsSNVs#08-alphafold-3-structure-analysis) in the companion repository. For class II, keep the full 15-mer and use AlphaFold 3 `model_0`. Compare the NetMHCIIpan binding core with the register observed in the AlphaFold 3 model. Record whether the junction falls within P1–P9 or in a flanking region. Use mhcii3dweb for class II binding predictions. The companion workflow’s 3pHLA-score applies to class I complexes.
+### Class I
+
+See the nsSNV repository for [08 · AlphaFold 3 structure analysis](https://github.com/kluong4/Ewing_Sarcoma_nsSNVs#08-alphafold-3-structure-analysis) and [09 · HADDOCK preparation and scoring](https://github.com/kluong4/Ewing_Sarcoma_nsSNVs#09-haddock-preparation-and-scoring). These steps use 3pHLA-score for class I complexes. No class I fusion peptide advanced to these steps.
+
+### Class II
+
+Use **mhcii3dweb** for class II binding predictions. Compare each fusion peptide with its available parental peptides for the same HLA-DR allele.
+
+For structural review, retain the full 15-mer and use AlphaFold 3 `model_0`. Compare the NetMHCIIpan binding core with the register observed in the model. Record whether the junction falls within P1–P9 or in a flanking region.
 
 ### Interpreting the comparisons
 
